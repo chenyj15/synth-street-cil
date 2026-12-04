@@ -1,0 +1,59 @@
+{
+  "candidate_internal_duplicates_excluded": 0,
+  "candidate_original_duplicates_excluded": 0,
+  "episode_names": [
+    "episode_04_new_s20261028_e00",
+    "episode_05_new_s20261028_e01",
+    "episode_06_new_s20261028_e02",
+    "episode_07_new_s20261030_e00",
+    "episode_08_new_s20261030_e01",
+    "episode_09_new_s20261030_e02",
+    "episode_10_new_straight"
+  ],
+  "original_dataset_rows_checked": 4000,
+  "original_unique_hashes_checked": 4000,
+  "output_csv": "~/expanded_carla_new3000_20261029/driving_log_cil_new3000.csv",
+  "output_csv_sha256": "2a2508bee9d04ec4cddfd60da93996d3e8a780fd4bb1cf146d3e3ff58882a796",
+  "purpose": "new unique CARLA control data",
+  "selected_command_counts": {
+    "0": 383,
+    "1": 684,
+    "2": 343,
+    "3": 1590
+  },
+  "selected_frames_manifest": "~/expanded_carla_new3000_20261029/selected_frames_manifest.csv",
+  "selected_frames_manifest_sha256": "a38ded2e81c4e85e188d5ec315dc2ed7aa88e03e2c65be3b1cd398c602e24a96",
+  "selected_original_hash_overlap": 0,
+  "selected_rows": 3000,
+  "selected_unique_image_hashes": 3000,
+  "selection_seed": 20261013,
+  "source_csv_files": {
+    "s20261028": {
+      "path": "~/cil_expanded_carla_candidates_20261029_t4/general/cil_run_20261029_213155/driving_log_cil.csv",
+      "policy": "all",
+      "sha256": "2d36629b598562ebf13982b732dfde0fee067a22b495dde6d23f5da457b5364f"
+    },
+    "s20261030": {
+      "path": "~/cil_expanded_carla_candidates_20261029_t4/general_seed20261030/cil_run_20261029_214401/driving_log_cil.csv",
+      "policy": "all",
+      "sha256": "9a63ff284ea22db7fd374e11b937c0c2b83777b7ec36d286515732baacb2880f"
+    },
+    "straight_s20261012": {
+      "path": "~/cil_expanded_carla_candidates_20261029_t4/straight_target_seed20261012/cil_right_supplement_20261029_215345/driving_log_cil.csv",
+      "policy": "moving_straight_only",
+      "sha256": "4f642e96e5af8640106909ed851c6e3eebe5d31ed85145dfea17ed72c5b80073"
+    }
+  },
+  "status": "verified",
+  "straight_candidate_filter": {
+    "command": 2,
+    "maximum_brake_exclusive": 0.5,
+    "minimum_speed_ms_exclusive": 1.0
+  },
+  "target_command_counts": {
+    "0": 383,
+    "1": 684,
+    "2": 343,
+    "3": 1590
+  }
+}

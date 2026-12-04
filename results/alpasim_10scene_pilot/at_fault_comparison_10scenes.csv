@@ -1,0 +1,11 @@
+scene,raw_collision_any,raw_collision_at_fault,raw_offroad_or_collision_at_fault,raw_collision_front,raw_collision_rear,raw_collision_lateral,raw_offroad,raw_wrong_lane,mixed_collision_any,mixed_collision_at_fault,mixed_offroad_or_collision_at_fault,mixed_collision_front,mixed_collision_rear,mixed_collision_lateral,mixed_offroad,mixed_wrong_lane
+clipgt-01d503d4-449b-46fc-8d78-9085e70d3554,0.0,,,0.0,0.0,0.0,0.0,0.0,0.0,,,0.0,0.0,0.0,0.0,0.0
+clipgt-023b7fcc-671c-40e3-9bd2-c66b0b073fbc,0.0,,,0.0,0.0,0.0,0.0,0.0,0.0,,,0.0,0.0,0.0,0.0,0.0
+clipgt-0245ff75-aa3f-46b7-ba87-16a7afb841af,1.0,,,1.0,1.0,0.0,0.0,1.0,1.0,,,1.0,1.0,0.0,0.0,1.0
+clipgt-026d6a39-bd8f-4175-bc61-fe50ed0403a3,0.0,,,0.0,0.0,0.0,0.0,0.0,0.0,,,0.0,0.0,0.0,0.0,0.0
+clipgt-02e075b9-fd24-426b-971b-7cfcb2074cc9,1.0,,,1.0,1.0,1.0,0.0,0.0,1.0,,,1.0,1.0,0.0,0.0,0.0
+clipgt-02eadd92-02f1-46d8-86fe-a9e338fed0b6,0.0,,,0.0,0.0,0.0,0.0,0.0,0.0,,,0.0,0.0,0.0,0.0,0.0
+clipgt-032b6f21-6799-4ad8-8712-0405f087ac4a,1.0,,,1.0,1.0,0.0,0.0,1.0,1.0,,,1.0,1.0,0.0,0.0,1.0
+clipgt-04394343-92f3-409c-9695-e7cd5397fa02,0.0,,,0.0,0.0,0.0,0.0,1.0,0.0,,,0.0,0.0,0.0,0.0,1.0
+clipgt-04749bb9-9b37-495b-bed0-77f0e33ac7da,1.0,,,1.0,1.0,0.0,0.0,0.0,1.0,,,1.0,1.0,0.0,0.0,0.0
+clipgt-048b974e-1546-488a-b8f9-d32bff77f5aa,1.0,,,1.0,1.0,0.0,0.0,1.0,0.0,,,0.0,0.0,0.0,0.0,1.0

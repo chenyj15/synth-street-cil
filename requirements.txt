@@ -1,0 +1,13 @@
+# Level 1: reproduce results on CPU
+pandas>=2.0
+matplotlib>=3.7
+jupyter
+
+# Level 2: run a checkpoint (uncomment)
+# torch>=2.1
+# torchvision>=0.16
+# pillow
+
+# Level 3: data collection needs the CARLA 0.9.15 Python client (matching the server),
+# plus numpy and opencv-python. The AlpaSim adapter is installed into AlpaSim's own
+# environment; see src/alpasim_adapter/pyproject.toml.

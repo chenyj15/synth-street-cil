@@ -1,0 +1,102 @@
+AlphaSim four-way comparison: 50 fixed scenes
+============================================================================================
+
+PRIMARY RESPONSIBILITY-AWARE SAFETY RESULT
+--------------------------------------------------------------------------------------------
+CARLA-only         At-fault collisions 14/50   Collision-free rate  72.0%
+Duplicated CARLA   At-fault collisions 14/50   Collision-free rate  72.0%
+CARLA + Cosmos     At-fault collisions 11/50   Collision-free rate  78.0%
+Expanded CARLA     At-fault collisions 12/50   Collision-free rate  76.0%
+
+OTHER EVENT METRICS
+--------------------------------------------------------------------------------------------
+Metric                                   CARLA   Duplicated    Cosmos   Expanded
+collision_at_fault                       14/50        14/50     11/50      12/50
+offroad_or_collision_at_fault            15/50        15/50     13/50      14/50
+collision_any                            30/50        30/50     29/50      29/50
+offroad                                   1/50         1/50      2/50       2/50
+wrong_lane                               16/50        16/50     17/50      15/50
+
+CONTINUOUS METRICS
+--------------------------------------------------------------------------------------------
+Metric                                    CARLA   Duplicated     Cosmos   Expanded
+progress_rel                             0.7401       0.7540     0.7435     0.7546
+plan_deviation                           0.2118       0.1864     0.2082     0.1828
+dist_to_gt_trajectory                    2.3436       1.7084     2.3128     1.6638
+dist_to_gt_location                     42.2055      35.4848    41.2559    34.0140
+
+SUPERVISED VALIDATION LOSS
+--------------------------------------------------------------------------------------------
+Model                 Best val MSE    Best exposure   Final val MSE
+CARLA-only              0.00024213            9,000      0.00024407
+Duplicated CARLA        0.00023612           18,000      0.00024219
+CARLA + Cosmos          0.00023819           18,000      0.00024892
+Expanded CARLA          0.00015170           18,000      0.00015725
+
+PAIRED AT-FAULT COMPARISONS
+--------------------------------------------------------------------------------------------
+CARLA-only vs Duplicated CARLA:
+  CARLA-only-only at-fault: 0; Duplicated CARLA-only at-fault: 0
+  Collision-free-rate difference (Duplicated CARLA minus CARLA-only): +0.0 pp
+  Paired bootstrap 95% CI: [+0.0, +0.0]
+  Exact McNemar p: 1.0000
+CARLA-only vs CARLA + Cosmos:
+  CARLA-only-only at-fault: 4; CARLA + Cosmos-only at-fault: 1
+  Collision-free-rate difference (CARLA + Cosmos minus CARLA-only): +6.0 pp
+  Paired bootstrap 95% CI: [-2.0, +16.0]
+  Exact McNemar p: 0.3750
+CARLA-only vs Expanded CARLA:
+  CARLA-only-only at-fault: 2; Expanded CARLA-only at-fault: 0
+  Collision-free-rate difference (Expanded CARLA minus CARLA-only): +4.0 pp
+  Paired bootstrap 95% CI: [+0.0, +10.0]
+  Exact McNemar p: 0.5000
+Duplicated CARLA vs CARLA + Cosmos:
+  Duplicated CARLA-only at-fault: 4; CARLA + Cosmos-only at-fault: 1
+  Collision-free-rate difference (CARLA + Cosmos minus Duplicated CARLA): +6.0 pp
+  Paired bootstrap 95% CI: [-2.0, +16.0]
+  Exact McNemar p: 0.3750
+Duplicated CARLA vs Expanded CARLA:
+  Duplicated CARLA-only at-fault: 2; Expanded CARLA-only at-fault: 0
+  Collision-free-rate difference (Expanded CARLA minus Duplicated CARLA): +4.0 pp
+  Paired bootstrap 95% CI: [+0.0, +10.0]
+  Exact McNemar p: 0.5000
+CARLA + Cosmos vs Expanded CARLA:
+  CARLA + Cosmos-only at-fault: 1; Expanded CARLA-only at-fault: 2
+  Collision-free-rate difference (Expanded CARLA minus CARLA + Cosmos): -2.0 pp
+  Paired bootstrap 95% CI: [-10.0, +4.0]
+  Exact McNemar p: 1.0000
+
+PAIRED WINS: CARLA + COSMOS VS EXPANDED CARLA
+--------------------------------------------------------------------------------------------
+collision_at_fault                   Cosmos  2   Expanded  1   Ties 47
+collision_any                        Cosmos  2   Expanded  2   Ties 46
+wrong_lane                           Cosmos  0   Expanded  2   Ties 48
+progress_rel                         Cosmos  8   Expanded 10   Ties 32
+plan_deviation                       Cosmos  9   Expanded 15   Ties 26
+dist_to_gt_trajectory                Cosmos 15   Expanded 32   Ties  3
+
+AT-FAULT DISCORDANT SCENES: CARLA + COSMOS VS EXPANDED CARLA
+--------------------------------------------------------------------------------------------
+Cosmos collided, Expanded avoided: 1
+  clipgt-0e899dd3-e544-4a30-a689-f00d08ba5770
+Expanded collided, Cosmos avoided: 2
+  clipgt-095cf563-c5d6-4f4f-9e98-7f179e733560
+  clipgt-0aed52b3-1394-4dc3-8553-c60929e6acf8
+Both collided: 10
+  clipgt-098e2482-6db2-473b-b08a-2a80be9320f3
+  clipgt-0ac02819-4171-4363-9458-ad2f192884bf
+  clipgt-0b1c9f60-1e7b-40e4-a221-f9e1c281aad7
+  clipgt-0cf6368d-ff81-4489-b01e-4103371ba12c
+  clipgt-0d4893f5-f575-4d98-b33f-0bdf3816bbed
+  clipgt-0d59b8c8-3706-4e32-82ed-3f6e0cfb6840
+  clipgt-0d76134f-350d-44b5-a694-208e9dab9600
+  clipgt-0d79a6a0-4aa7-4eb1-aea1-31fd55bd71d7
+  clipgt-0e02fb8c-182a-41a6-a194-010bc7ef4f28
+  clipgt-0fa7060f-1481-4ff3-977e-510285e2515d
+
+INTERPRETATION GUARDRAIL
+--------------------------------------------------------------------------------------------
+Use collision_at_fault as the primary AlphaSim safety outcome.
+The supervised validation episode is Raw CARLA and may favor in-domain Expanded CARLA data.
+A confidence interval containing zero or a large paired-test p-value is not statistically conclusive.
+Mixed vs Expanded answers a practical augmentation-choice question; it does not isolate appearance from trajectory diversity.

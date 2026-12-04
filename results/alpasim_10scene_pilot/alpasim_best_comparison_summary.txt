@@ -1,0 +1,19 @@
+AlphaSim best-checkpoint comparison: 10 identical scenes
+=============================================================
+collision_any            Raw 5/10   Mixed 4/10
+offroad                  Raw 0/10   Mixed 0/10
+wrong_lane               Raw 4/10   Mixed 4/10
+
+collision_free_rate      Raw 50.0%   Mixed 60.0%
+
+progress_rel             Raw 0.6916   Mixed 0.6924
+plan_deviation           Raw 0.2708   Mixed 0.2850
+dist_to_gt_trajectory    Raw 5.2851   Mixed 4.9908
+dist_to_gt_location      Raw 74.9034   Mixed 75.0413
+
+Paired scene wins
+collision_any            Mixed 1, Raw 0, ties 9
+wrong_lane               Mixed 0, Raw 0, ties 10
+progress_rel             Mixed 5, Raw 3, ties 2
+plan_deviation           Mixed 2, Raw 8, ties 0
+dist_to_gt_trajectory    Mixed 6, Raw 4, ties 0

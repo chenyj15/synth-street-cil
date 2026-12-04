@@ -1,0 +1,21 @@
+# Model weights are distributed via GitHub Releases, not git
+weights/
+*.pth
+*.pt
+
+# Data and generated output
+data/
+outputs/
+alpasim_runs/
+*.mp4
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS
+.DS_Store
+._*
